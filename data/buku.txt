@@ -1,0 +1,36 @@
+5
+1
+Harry Potter dan Batu Bertuah
+J.K. Rowling
+Gramedia
+1997
+125000
+10
+2
+Laskar Pelangi
+Andrea Hirata
+Bentang Pustaka
+2005
+85000
+15
+3
+Bumi Manusia
+Pramoedya Ananta Toer
+Hasta Mitra
+1980
+95000
+8
+4
+Dilan 1990
+Pidi Baiq
+Pastel Books
+2014
+75000
+20
+5
+The Hobbit
+J.R.R. Tolkien
+Allen & Unwin
+1937
+110000
+5
